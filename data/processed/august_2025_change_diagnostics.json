@@ -1,0 +1,50 @@
+{
+  "interpretation": "Descriptive screening only. A persistent stage shift is not proof of channel change; gauge datum, reporting, rainfall error, and antecedent wetness remain alternatives.",
+  "stage_units": "ft",
+  "rain_product": "AORC retrospective hourly analysis, mm; not an as-issued operational rain input",
+  "windows": {
+    "pre_28d": {
+      "start_utc": "2025-07-09T00:00:00+00:00",
+      "end_utc_exclusive": "2025-08-06T00:00:00+00:00",
+      "days": 28,
+      "median_daily_stage_ft": 1.394,
+      "median_daily_min_stage_ft": 1.365,
+      "median_daily_max_stage_ft": 1.51,
+      "total_aorc_rain_mm": 146.1
+    },
+    "post_1_7d": {
+      "start_utc": "2025-08-14T00:00:00+00:00",
+      "end_utc_exclusive": "2025-08-21T00:00:00+00:00",
+      "days": 7,
+      "median_daily_stage_ft": 1.66,
+      "median_daily_min_stage_ft": 1.61,
+      "median_daily_max_stage_ft": 1.73,
+      "total_aorc_rain_mm": 17.3
+    },
+    "post_8_28d": {
+      "start_utc": "2025-08-21T00:00:00+00:00",
+      "end_utc_exclusive": "2025-09-11T00:00:00+00:00",
+      "days": 21,
+      "median_daily_stage_ft": 1.29,
+      "median_daily_min_stage_ft": 1.26,
+      "median_daily_max_stage_ft": 1.34,
+      "total_aorc_rain_mm": 8.3
+    },
+    "post_29_56d": {
+      "start_utc": "2025-09-11T00:00:00+00:00",
+      "end_utc_exclusive": "2025-10-09T00:00:00+00:00",
+      "days": 28,
+      "median_daily_stage_ft": 1.195,
+      "median_daily_min_stage_ft": 1.185,
+      "median_daily_max_stage_ft": 1.22,
+      "total_aorc_rain_mm": 40.4
+    },
+    "storm": {
+      "peak_hour_utc": "2025-08-06T17:00:00+00:00",
+      "peak_stage_ft": 8.65,
+      "minimum_in_previous_48h_ft": 1.21,
+      "first_hour_with_hourly_min_within_0_2ft_of_pre_storm_min_within_30d": "2025-08-22T06:00:00+00:00",
+      "event_rain_aug06_aug13_mm": 199.4
+    }
+  }
+}

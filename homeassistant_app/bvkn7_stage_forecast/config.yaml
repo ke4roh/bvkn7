@@ -1,0 +1,26 @@
+name: "BVKN7 Stage Forecast"
+slug: bvkn7_stage_forecast
+version: "0.1.0"
+description: "Local BVKN7 stage forecast using HRRR; includes standalone Docker deployment."
+arch:
+  - amd64
+  - aarch64
+startup: application
+boot: auto
+init: true
+map:
+  - type: data
+    path: /data
+ports:
+  8000/tcp:
+ports_description:
+  8000/tcp: "Local forecast JSON API (normally internal to Home Assistant)"
+watchdog: "http://[HOST]:8000/health"
+options:
+  poll_interval_seconds: 300
+  hrrr_scan_interval_seconds: 300
+  max_stage_age_minutes: 30
+schema:
+  poll_interval_seconds: "int(60,1800)"
+  hrrr_scan_interval_seconds: "int(60,1800)"
+  max_stage_age_minutes: "int(10,120)"

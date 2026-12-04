@@ -1,0 +1,49 @@
+# Python environments, bytecode, and tool caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local credentials and configuration
+.env
+.env.*
+!.env.example
+secrets.yaml
+
+# Generated packages and build output
+dist/
+build/
+*.egg-info/
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+
+# Downloaded source exports and cached archive metadata
+data/raw/bvkn7.csv
+data/raw/aorc_2022_zmetadata.json
+data/raw/nwps_bvkn7*.json
+
+# Large or reproducible processed data products
+data/processed/bvkn7_5min.csv
+data/processed/bvkn7_aorc_hourly.csv
+data/processed/bvkn7_mrms_hourly.csv
+data/processed/bvkn7_hrrr_*.csv
+data/processed/bvkn7_hrrr_training_rows_*.csv
+data/processed/bvkn7_live_hybrid_predictions.csv
+data/processed/bvkn7_nearest_level_time_matches.csv
+data/processed/bvkn7_off_grid.csv
+data/processed/bvkn7_gaps.csv
+data/processed/august_2025_*.csv
+data/processed/hrrr_event_dates.csv
+data/processed/hrrr_fetch_dates.txt
+data/processed/hrrr_training_dates.txt
+
+# Intentionally not ignored: the HA package needs
+# data/processed/bvkn7_live_hybrid.joblib and bvkn7_watershed.geojson.
+# Keep compact *metrics.json reports, hrrr_post_august_dates.txt, and
+# data/raw/streamstats_bvkn7.json versionable as well.

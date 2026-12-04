@@ -1,0 +1,503 @@
+{
+  "status": "exploratory_selected_event_backtest",
+  "definition": "Observed stage slope uses centered 3-hour-median smoothing. Peaks require 0.5-ft prominence and 12-hour separation. Phase labels are for scoring only, never model inputs.",
+  "scored_rows": 3506,
+  "forecast_origins": 78,
+  "observed_absolute_slope_ft_per_hour_quantiles": {
+    "q50": 0.015,
+    "q90": 0.285
+  },
+  "metrics_by_phase": {
+    "base_or_other": {
+      "n": 832,
+      "persistence": {
+        "mae_ft": 0.1234,
+        "rmse_ft": 0.2535,
+        "n": 832
+      },
+      "dry_recession": {
+        "mae_ft": 0.1004,
+        "rmse_ft": 0.2127,
+        "n": 832
+      },
+      "hydrology": {
+        "mae_ft": 0.148,
+        "rmse_ft": 0.3949,
+        "n": 832
+      },
+      "tree": {
+        "mae_ft": 0.3827,
+        "rmse_ft": 0.6232,
+        "n": 832
+      },
+      "hybrid": {
+        "mae_ft": 0.3259,
+        "rmse_ft": 0.5139,
+        "n": 832
+      }
+    },
+    "crest": {
+      "n": 284,
+      "persistence": {
+        "mae_ft": 2.3611,
+        "rmse_ft": 3.0022,
+        "n": 284
+      },
+      "dry_recession": {
+        "mae_ft": 2.3561,
+        "rmse_ft": 2.9961,
+        "n": 284
+      },
+      "hydrology": {
+        "mae_ft": 1.812,
+        "rmse_ft": 2.5363,
+        "n": 284
+      },
+      "tree": {
+        "mae_ft": 1.5786,
+        "rmse_ft": 2.2509,
+        "n": 284
+      },
+      "hybrid": {
+        "mae_ft": 1.6454,
+        "rmse_ft": 2.419,
+        "n": 284
+      }
+    },
+    "drainage_tail": {
+      "n": 1235,
+      "persistence": {
+        "mae_ft": 0.6732,
+        "rmse_ft": 1.2997,
+        "n": 1235
+      },
+      "dry_recession": {
+        "mae_ft": 0.3531,
+        "rmse_ft": 0.5672,
+        "n": 1235
+      },
+      "hydrology": {
+        "mae_ft": 0.4685,
+        "rmse_ft": 0.7764,
+        "n": 1235
+      },
+      "tree": {
+        "mae_ft": 0.5231,
+        "rmse_ft": 0.9616,
+        "n": 1235
+      },
+      "hybrid": {
+        "mae_ft": 0.3582,
+        "rmse_ft": 0.5557,
+        "n": 1235
+      }
+    },
+    "prompt_retreat": {
+      "n": 578,
+      "persistence": {
+        "mae_ft": 1.2434,
+        "rmse_ft": 1.8434,
+        "n": 578
+      },
+      "dry_recession": {
+        "mae_ft": 1.1545,
+        "rmse_ft": 1.6819,
+        "n": 578
+      },
+      "hydrology": {
+        "mae_ft": 1.0551,
+        "rmse_ft": 1.5752,
+        "n": 578
+      },
+      "tree": {
+        "mae_ft": 1.0102,
+        "rmse_ft": 1.4297,
+        "n": 578
+      },
+      "hybrid": {
+        "mae_ft": 0.9111,
+        "rmse_ft": 1.4337,
+        "n": 578
+      }
+    },
+    "rising_limb": {
+      "n": 577,
+      "persistence": {
+        "mae_ft": 0.6288,
+        "rmse_ft": 1.3318,
+        "n": 577
+      },
+      "dry_recession": {
+        "mae_ft": 0.5629,
+        "rmse_ft": 1.1997,
+        "n": 577
+      },
+      "hydrology": {
+        "mae_ft": 0.5522,
+        "rmse_ft": 1.1776,
+        "n": 577
+      },
+      "tree": {
+        "mae_ft": 0.8393,
+        "rmse_ft": 1.2832,
+        "n": 577
+      },
+      "hybrid": {
+        "mae_ft": 0.6718,
+        "rmse_ft": 1.1526,
+        "n": 577
+      }
+    }
+  },
+  "metrics_by_absolute_slope_bin": {
+    "flat_lower_half": {
+      "n": 1841,
+      "persistence": {
+        "mae_ft": 0.2261,
+        "rmse_ft": 0.4835,
+        "n": 1841
+      },
+      "dry_recession": {
+        "mae_ft": 0.1352,
+        "rmse_ft": 0.2438,
+        "n": 1841
+      },
+      "hydrology": {
+        "mae_ft": 0.2047,
+        "rmse_ft": 0.4221,
+        "n": 1841
+      },
+      "tree": {
+        "mae_ft": 0.3603,
+        "rmse_ft": 0.5624,
+        "n": 1841
+      },
+      "hybrid": {
+        "mae_ft": 0.2968,
+        "rmse_ft": 0.4476,
+        "n": 1841
+      }
+    },
+    "moderate_50_90pct": {
+      "n": 1317,
+      "persistence": {
+        "mae_ft": 1.1121,
+        "rmse_ft": 1.8241,
+        "n": 1317
+      },
+      "dry_recession": {
+        "mae_ft": 0.8867,
+        "rmse_ft": 1.4236,
+        "n": 1317
+      },
+      "hydrology": {
+        "mae_ft": 0.869,
+        "rmse_ft": 1.4345,
+        "n": 1317
+      },
+      "tree": {
+        "mae_ft": 0.9534,
+        "rmse_ft": 1.4782,
+        "n": 1317
+      },
+      "hybrid": {
+        "mae_ft": 0.7483,
+        "rmse_ft": 1.2918,
+        "n": 1317
+      }
+    },
+    "steep_top_10pct": {
+      "n": 348,
+      "persistence": {
+        "mae_ft": 2.3139,
+        "rmse_ft": 2.874,
+        "n": 348
+      },
+      "dry_recession": {
+        "mae_ft": 2.196,
+        "rmse_ft": 2.7707,
+        "n": 348
+      },
+      "hydrology": {
+        "mae_ft": 1.7917,
+        "rmse_ft": 2.3349,
+        "n": 348
+      },
+      "tree": {
+        "mae_ft": 1.6151,
+        "rmse_ft": 2.1277,
+        "n": 348
+      },
+      "hybrid": {
+        "mae_ft": 1.6178,
+        "rmse_ft": 2.178,
+        "n": 348
+      }
+    }
+  },
+  "slope_weighted_mae": {
+    "persistence": {
+      "slope_weighted_mae_ft": 1.0251,
+      "mean_weight": 1.0,
+      "n": 3506
+    },
+    "dry_recession": {
+      "slope_weighted_mae_ft": 0.8856,
+      "mean_weight": 1.0,
+      "n": 3506
+    },
+    "hydrology": {
+      "slope_weighted_mae_ft": 0.8126,
+      "mean_weight": 1.0,
+      "n": 3506
+    },
+    "tree": {
+      "slope_weighted_mae_ft": 0.8722,
+      "mean_weight": 1.0,
+      "n": 3506
+    },
+    "hybrid": {
+      "slope_weighted_mae_ft": 0.7732,
+      "mean_weight": 1.0,
+      "n": 3506
+    }
+  },
+  "trajectory_rate_metrics": {
+    "dry_recession": {
+      "smoothed_1h_stage_change_mae_ft_per_hour": 0.0949,
+      "smoothed_1h_stage_change_bias_ft_per_hour": -0.01,
+      "rise_fall_direction_accuracy_active_changes": 0.704,
+      "n_hourly_changes": 3424,
+      "n_active_changes": 1534
+    },
+    "hybrid": {
+      "smoothed_1h_stage_change_mae_ft_per_hour": 0.1502,
+      "smoothed_1h_stage_change_bias_ft_per_hour": 0.0009,
+      "rise_fall_direction_accuracy_active_changes": 0.5065,
+      "n_hourly_changes": 3424,
+      "n_active_changes": 1534
+    },
+    "hydrology": {
+      "smoothed_1h_stage_change_mae_ft_per_hour": 0.1066,
+      "smoothed_1h_stage_change_bias_ft_per_hour": 0.0049,
+      "rise_fall_direction_accuracy_active_changes": 0.7386,
+      "n_hourly_changes": 3424,
+      "n_active_changes": 1534
+    },
+    "persistence": {
+      "smoothed_1h_stage_change_mae_ft_per_hour": 0.0969,
+      "smoothed_1h_stage_change_bias_ft_per_hour": -0.0016,
+      "rise_fall_direction_accuracy_active_changes": 0.0,
+      "n_hourly_changes": 3424,
+      "n_active_changes": 1534
+    },
+    "tree": {
+      "smoothed_1h_stage_change_mae_ft_per_hour": 0.1851,
+      "smoothed_1h_stage_change_bias_ft_per_hour": 0.0056,
+      "rise_fall_direction_accuracy_active_changes": 0.4596,
+      "n_hourly_changes": 3424,
+      "n_active_changes": 1534
+    }
+  },
+  "forecast_path_shape_metrics": {
+    "qualifying_rising_event_paths": 54,
+    "predicted_peak_detection_count": {
+      "persistence": 0,
+      "dry_recession": 0,
+      "hydrology": 41,
+      "tree": 54,
+      "hybrid": 51
+    },
+    "peak_value_error": {
+      "persistence": {
+        "mean": 2.811,
+        "n": 54,
+        "units": "ft; predicted maximum vs observed maximum"
+      },
+      "dry_recession": {
+        "mean": 2.82,
+        "n": 54,
+        "units": "ft; predicted maximum vs observed maximum"
+      },
+      "hydrology": {
+        "mean": 1.918,
+        "n": 54,
+        "units": "ft; predicted maximum vs observed maximum"
+      },
+      "tree": {
+        "mean": 1.786,
+        "n": 54,
+        "units": "ft; predicted maximum vs observed maximum"
+      },
+      "hybrid": {
+        "mean": 1.647,
+        "n": 54,
+        "units": "ft; predicted maximum vs observed maximum"
+      }
+    },
+    "peak_timing_error": {
+      "persistence": {
+        "mean": null,
+        "n": 0,
+        "units": "hours"
+      },
+      "dry_recession": {
+        "mean": null,
+        "n": 0,
+        "units": "hours"
+      },
+      "hydrology": {
+        "mean": 8.171,
+        "n": 41,
+        "units": "hours"
+      },
+      "tree": {
+        "mean": 6.5,
+        "n": 54,
+        "units": "hours"
+      },
+      "hybrid": {
+        "mean": 6.588,
+        "n": 51,
+        "units": "hours"
+      }
+    },
+    "prompt_retreat_rate_error": {
+      "persistence": {
+        "mean": 0.303,
+        "n": 49,
+        "units": "ft/hour over 6h after observed crest"
+      },
+      "dry_recession": {
+        "mean": 0.295,
+        "n": 49,
+        "units": "ft/hour over 6h after observed crest"
+      },
+      "hydrology": {
+        "mean": 0.366,
+        "n": 49,
+        "units": "ft/hour over 6h after observed crest"
+      },
+      "tree": {
+        "mean": 0.322,
+        "n": 49,
+        "units": "ft/hour over 6h after observed crest"
+      },
+      "hybrid": {
+        "mean": 0.334,
+        "n": 49,
+        "units": "ft/hour over 6h after observed crest"
+      }
+    },
+    "late_tail_mae": {
+      "persistence": {
+        "mean": 0.669,
+        "n": 35,
+        "units": "ft; from 12h after observed crest to forecast end"
+      },
+      "dry_recession": {
+        "mean": 0.656,
+        "n": 35,
+        "units": "ft; from 12h after observed crest to forecast end"
+      },
+      "hydrology": {
+        "mean": 0.777,
+        "n": 35,
+        "units": "ft; from 12h after observed crest to forecast end"
+      },
+      "tree": {
+        "mean": 0.59,
+        "n": 35,
+        "units": "ft; from 12h after observed crest to forecast end"
+      },
+      "hybrid": {
+        "mean": 0.582,
+        "n": 35,
+        "units": "ft; from 12h after observed crest to forecast end"
+      }
+    },
+    "late_tail_integrated_absolute_error": {
+      "persistence": {
+        "mean": 11.756,
+        "n": 35,
+        "units": "ft-hours; hourly tail samples summed"
+      },
+      "dry_recession": {
+        "mean": 11.074,
+        "n": 35,
+        "units": "ft-hours; hourly tail samples summed"
+      },
+      "hydrology": {
+        "mean": 13.41,
+        "n": 35,
+        "units": "ft-hours; hourly tail samples summed"
+      },
+      "tree": {
+        "mean": 10.251,
+        "n": 35,
+        "units": "ft-hours; hourly tail samples summed"
+      },
+      "hybrid": {
+        "mean": 9.726,
+        "n": 35,
+        "units": "ft-hours; hourly tail samples summed"
+      }
+    },
+    "horizon_end_error": {
+      "persistence": {
+        "mean": 0.847,
+        "n": 54,
+        "units": "ft at lead 45h"
+      },
+      "dry_recession": {
+        "mean": 0.772,
+        "n": 54,
+        "units": "ft at lead 45h"
+      },
+      "hydrology": {
+        "mean": 0.877,
+        "n": 54,
+        "units": "ft at lead 45h"
+      },
+      "tree": {
+        "mean": 0.683,
+        "n": 54,
+        "units": "ft at lead 45h"
+      },
+      "hybrid": {
+        "mean": 0.627,
+        "n": 54,
+        "units": "ft at lead 45h"
+      }
+    },
+    "time_to_within_0_2ft_of_antecedent_lowflow": {
+      "persistence": {
+        "mean": null,
+        "n": 0,
+        "units": "hours; only paths where both actual and forecast return"
+      },
+      "dry_recession": {
+        "mean": null,
+        "n": 0,
+        "units": "hours; only paths where both actual and forecast return"
+      },
+      "hydrology": {
+        "mean": null,
+        "n": 0,
+        "units": "hours; only paths where both actual and forecast return"
+      },
+      "tree": {
+        "mean": null,
+        "n": 0,
+        "units": "hours; only paths where both actual and forecast return"
+      },
+      "hybrid": {
+        "mean": null,
+        "n": 0,
+        "units": "hours; only paths where both actual and forecast return"
+      }
+    }
+  },
+  "interpretation_note": "Keep ordinary MAE/RMSE, but also report phase, slope-bin, peak, prompt-retreat, and late-tail metrics. The slope-weighted score is secondary and should be calibrated to application cost, not substituted blindly for the standard scores.",
+  "limitations": "Selected origins and 2025 holdout are sparse. Tail statistics are conditional on a prominent observed rise in the forecast window; return-time counts include only cases where both paths cross within the horizon."
+}

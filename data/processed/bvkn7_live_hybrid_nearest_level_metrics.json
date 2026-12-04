@@ -1,0 +1,99 @@
+{
+  "status": "exploratory_event_holdout",
+  "level_tolerance_ft": 0.05,
+  "search_window_hours_each_side": 24,
+  "predictions": 5145,
+  "scored_event_blocks": 11,
+  "stage_metrics_by_model": {
+    "gated_005": {
+      "mae_ft": 0.6773,
+      "rmse_ft": 1.2201
+    },
+    "gated_015": {
+      "mae_ft": 0.5832,
+      "rmse_ft": 1.1416
+    },
+    "hybrid": {
+      "mae_ft": 0.5832,
+      "rmse_ft": 1.1017
+    },
+    "hydrology": {
+      "mae_ft": 0.699,
+      "rmse_ft": 1.2443
+    }
+  },
+  "metrics_by_model_and_observed_slope": {
+    "gated_005|low": {
+      "predictions": 2506,
+      "match_rate": 0.67,
+      "median_abs_time_error_hours_when_matched": 8.0,
+      "within_12h_fraction_of_all_predictions": 0.446
+    },
+    "gated_005|moderate": {
+      "predictions": 2245,
+      "match_rate": 0.549,
+      "median_abs_time_error_hours_when_matched": 6.0,
+      "within_12h_fraction_of_all_predictions": 0.38
+    },
+    "gated_005|steep": {
+      "predictions": 394,
+      "match_rate": 0.404,
+      "median_abs_time_error_hours_when_matched": 7.0,
+      "within_12h_fraction_of_all_predictions": 0.277
+    },
+    "gated_015|low": {
+      "predictions": 2506,
+      "match_rate": 0.697,
+      "median_abs_time_error_hours_when_matched": 7.0,
+      "within_12h_fraction_of_all_predictions": 0.469
+    },
+    "gated_015|moderate": {
+      "predictions": 2245,
+      "match_rate": 0.6,
+      "median_abs_time_error_hours_when_matched": 6.0,
+      "within_12h_fraction_of_all_predictions": 0.456
+    },
+    "gated_015|steep": {
+      "predictions": 394,
+      "match_rate": 0.411,
+      "median_abs_time_error_hours_when_matched": 7.0,
+      "within_12h_fraction_of_all_predictions": 0.284
+    },
+    "hybrid|low": {
+      "predictions": 2506,
+      "match_rate": 0.493,
+      "median_abs_time_error_hours_when_matched": 7.0,
+      "within_12h_fraction_of_all_predictions": 0.329
+    },
+    "hybrid|moderate": {
+      "predictions": 2245,
+      "match_rate": 0.597,
+      "median_abs_time_error_hours_when_matched": 6.0,
+      "within_12h_fraction_of_all_predictions": 0.466
+    },
+    "hybrid|steep": {
+      "predictions": 394,
+      "match_rate": 0.523,
+      "median_abs_time_error_hours_when_matched": 7.0,
+      "within_12h_fraction_of_all_predictions": 0.358
+    },
+    "hydrology|low": {
+      "predictions": 2506,
+      "match_rate": 0.664,
+      "median_abs_time_error_hours_when_matched": 8.0,
+      "within_12h_fraction_of_all_predictions": 0.436
+    },
+    "hydrology|moderate": {
+      "predictions": 2245,
+      "match_rate": 0.539,
+      "median_abs_time_error_hours_when_matched": 7.0,
+      "within_12h_fraction_of_all_predictions": 0.361
+    },
+    "hydrology|steep": {
+      "predictions": 394,
+      "match_rate": 0.406,
+      "median_abs_time_error_hours_when_matched": 5.0,
+      "within_12h_fraction_of_all_predictions": 0.282
+    }
+  }
+}

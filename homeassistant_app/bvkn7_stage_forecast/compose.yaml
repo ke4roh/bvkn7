@@ -1,0 +1,13 @@
+services:
+  bvkn7-stage-forecast:
+    build:
+      context: .
+    image: local/bvkn7-stage-forecast:latest
+    container_name: bvkn7-stage-forecast
+    platform: linux/amd64
+    restart: unless-stopped
+    init: true
+    ports:
+      - "${BVKN7_BIND_ADDRESS:-0.0.0.0}:8000:8000"
+    environment:
+      LOG_LEVEL: "${LOG_LEVEL:-INFO}"

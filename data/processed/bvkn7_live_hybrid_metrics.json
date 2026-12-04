@@ -1,0 +1,102 @@
+{
+  "status": "exploratory_event_holdout",
+  "training": "origins through 2024; 2025 selected events held out",
+  "deployment_bundle_training_cutoff_year": 2025,
+  "features": [
+    "stage_t0_ft",
+    "stage_t1_ft",
+    "stage_t3_ft",
+    "stage_t6_ft",
+    "stage_t12_ft",
+    "stage_t24_ft",
+    "stage_delta_5m_ft",
+    "stage_slope_5m_ft_per_hr",
+    "stage_delta_15m_ft",
+    "stage_slope_15m_ft_per_hr",
+    "stage_delta_30m_ft",
+    "stage_slope_30m_ft_per_hr",
+    "stage_delta_60m_ft",
+    "stage_slope_60m_ft_per_hr",
+    "stage_delta_180m_ft",
+    "stage_slope_180m_ft_per_hr",
+    "stage_delta_360m_ft",
+    "stage_slope_360m_ft_per_hr",
+    "stage_delta_720m_ft",
+    "stage_slope_720m_ft_per_hr",
+    "stage_delta_1440m_ft",
+    "stage_slope_1440m_ft_per_hr",
+    "stage_curvature_5_15m",
+    "stage_age_minutes",
+    "stage_min_3h_ft",
+    "stage_max_3h_ft",
+    "stage_coverage_3h",
+    "stage_min_6h_ft",
+    "stage_max_6h_ft",
+    "stage_coverage_6h",
+    "stage_min_12h_ft",
+    "stage_max_12h_ft",
+    "stage_coverage_12h",
+    "stage_min_24h_ft",
+    "stage_max_24h_ft",
+    "stage_coverage_24h",
+    "season_sin",
+    "season_cos",
+    "hour_sin",
+    "hour_cos",
+    "forecast_1_3h_mm",
+    "forecast_4_6h_mm",
+    "forecast_7_12h_mm",
+    "forecast_13_24h_mm",
+    "forecast_25_36h_mm",
+    "forecast_37_45h_mm",
+    "forecast_cumulative_mm",
+    "forecast_max_1h_mm",
+    "forecast_wet_hours_gt1mm"
+  ],
+  "feature_policy": "observed stage history and archived HRRR only; retrospective AORC predictors excluded",
+  "calibrated_recession": 0.9747129612791232,
+  "calibrated_runoff_ft_per_mm": 0.052084544251507534,
+  "hydrology_calibration_pairs": 9352,
+  "scored_event_blocks": 11,
+  "metrics": {
+    "25-45h": {
+      "hydrology": {
+        "mae_ft": 0.699,
+        "rmse_ft": 1.2443,
+        "n": 5145
+      },
+      "hybrid": {
+        "mae_ft": 0.5832,
+        "rmse_ft": 1.1017,
+        "n": 5145
+      }
+    },
+    "25-36h": {
+      "hydrology": {
+        "mae_ft": 0.6982,
+        "rmse_ft": 1.265,
+        "n": 3748
+      },
+      "hybrid": {
+        "mae_ft": 0.61,
+        "rmse_ft": 1.1353,
+        "n": 3748
+      }
+    },
+    "37-45h": {
+      "hydrology": {
+        "mae_ft": 0.7011,
+        "rmse_ft": 1.1867,
+        "n": 1397
+      },
+      "hybrid": {
+        "mae_ft": 0.5111,
+        "rmse_ft": 1.0061,
+        "n": 1397
+      }
+    }
+  },
+  "warning": "Selected event sample with overlapping origins; exploratory only. Compare against the existing hybrid and inspect timing/slope strata before deployment.",
+  "model_artifact": "data/processed/bvkn7_live_hybrid.joblib",
+  "predictions": "data/processed/bvkn7_live_hybrid_predictions.csv"
+}

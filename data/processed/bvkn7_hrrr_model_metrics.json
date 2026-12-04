@@ -1,0 +1,428 @@
+{
+  "status": "exploratory_selected_event_backtest",
+  "validation": "held-out 2025 selected storm and dry-control dates; prior years train",
+  "lead_hours": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44,
+    45
+  ],
+  "recession_factor_per_hour": 0.974713,
+  "runoff_coefficient_ft_per_mm": 0.052085,
+  "hydrology_calibration_hourly_pairs_through_2024": 9352,
+  "rain_inputs": {
+    "future": "HRRR archived forecast; historical publication cutoff assumed init+3h",
+    "antecedent_features": "AORC retrospective analysis; unavailable in this form at forecast time"
+  },
+  "metrics_by_lead_band": {
+    "1-6h": {
+      "n": 468,
+      "persistence": {
+        "mae_ft": 0.2753,
+        "rmse_ft": 0.7694,
+        "n": 468
+      },
+      "dry_recession": {
+        "mae_ft": 0.2583,
+        "rmse_ft": 0.7391,
+        "n": 468
+      },
+      "hydrology": {
+        "mae_ft": 0.2598,
+        "rmse_ft": 0.7341,
+        "n": 468
+      },
+      "tree": {
+        "mae_ft": 0.4662,
+        "rmse_ft": 0.9597,
+        "n": 468
+      },
+      "hybrid": {
+        "mae_ft": 0.3392,
+        "rmse_ft": 0.7086,
+        "n": 468
+      }
+    },
+    "7-24h": {
+      "n": 1404,
+      "persistence": {
+        "mae_ft": 0.7573,
+        "rmse_ft": 1.5187,
+        "n": 1404
+      },
+      "dry_recession": {
+        "mae_ft": 0.654,
+        "rmse_ft": 1.3569,
+        "n": 1404
+      },
+      "hydrology": {
+        "mae_ft": 0.6034,
+        "rmse_ft": 1.2297,
+        "n": 1404
+      },
+      "tree": {
+        "mae_ft": 0.7388,
+        "rmse_ft": 1.2102,
+        "n": 1404
+      },
+      "hybrid": {
+        "mae_ft": 0.6541,
+        "rmse_ft": 1.1407,
+        "n": 1404
+      }
+    },
+    "25-45h": {
+      "n": 1634,
+      "persistence": {
+        "mae_ft": 0.9144,
+        "rmse_ft": 1.5978,
+        "n": 1634
+      },
+      "dry_recession": {
+        "mae_ft": 0.6987,
+        "rmse_ft": 1.2637,
+        "n": 1634
+      },
+      "hydrology": {
+        "mae_ft": 0.7198,
+        "rmse_ft": 1.2517,
+        "n": 1634
+      },
+      "tree": {
+        "mae_ft": 0.75,
+        "rmse_ft": 1.2488,
+        "n": 1634
+      },
+      "hybrid": {
+        "mae_ft": 0.623,
+        "rmse_ft": 1.1486,
+        "n": 1634
+      }
+    }
+  },
+  "event_count_scored": 10,
+  "event_scores": {
+    "dry_control": {
+      "n": 495,
+      "persistence": {
+        "mae_ft": 0.1347,
+        "rmse_ft": 0.223,
+        "n": 495
+      },
+      "dry_recession": {
+        "mae_ft": 0.1127,
+        "rmse_ft": 0.2225,
+        "n": 495
+      },
+      "hydrology": {
+        "mae_ft": 0.0896,
+        "rmse_ft": 0.1614,
+        "n": 495
+      },
+      "tree": {
+        "mae_ft": 0.3892,
+        "rmse_ft": 0.5941,
+        "n": 495
+      },
+      "hybrid": {
+        "mae_ft": 0.2368,
+        "rmse_ft": 0.3362,
+        "n": 495
+      }
+    },
+    "post_august_dry_recession": {
+      "n": 180,
+      "persistence": {
+        "mae_ft": 0.0224,
+        "rmse_ft": 0.0261,
+        "n": 180
+      },
+      "dry_recession": {
+        "mae_ft": 0.0349,
+        "rmse_ft": 0.0392,
+        "n": 180
+      },
+      "hydrology": {
+        "mae_ft": 0.0384,
+        "rmse_ft": 0.0432,
+        "n": 180
+      },
+      "tree": {
+        "mae_ft": 0.1131,
+        "rmse_ft": 0.1532,
+        "n": 180
+      },
+      "hybrid": {
+        "mae_ft": 0.1763,
+        "rmse_ft": 0.2225,
+        "n": 180
+      }
+    },
+    "post_august_event_rain": {
+      "n": 360,
+      "persistence": {
+        "mae_ft": 0.2786,
+        "rmse_ft": 0.409,
+        "n": 360
+      },
+      "dry_recession": {
+        "mae_ft": 0.1796,
+        "rmse_ft": 0.3015,
+        "n": 360
+      },
+      "hydrology": {
+        "mae_ft": 0.3169,
+        "rmse_ft": 0.6698,
+        "n": 360
+      },
+      "tree": {
+        "mae_ft": 0.3843,
+        "rmse_ft": 0.6217,
+        "n": 360
+      },
+      "hybrid": {
+        "mae_ft": 0.4197,
+        "rmse_ft": 0.6795,
+        "n": 360
+      }
+    },
+    "storm_23_peak_31.8mm": {
+      "n": 360,
+      "persistence": {
+        "mae_ft": 0.8717,
+        "rmse_ft": 1.4228,
+        "n": 360
+      },
+      "dry_recession": {
+        "mae_ft": 0.7358,
+        "rmse_ft": 1.082,
+        "n": 360
+      },
+      "hydrology": {
+        "mae_ft": 0.7938,
+        "rmse_ft": 1.1194,
+        "n": 360
+      },
+      "tree": {
+        "mae_ft": 0.8463,
+        "rmse_ft": 1.111,
+        "n": 360
+      },
+      "hybrid": {
+        "mae_ft": 0.6443,
+        "rmse_ft": 0.9467,
+        "n": 360
+      }
+    },
+    "storm_24_peak_30.4mm": {
+      "n": 359,
+      "persistence": {
+        "mae_ft": 0.4951,
+        "rmse_ft": 0.7213,
+        "n": 359
+      },
+      "dry_recession": {
+        "mae_ft": 0.4163,
+        "rmse_ft": 0.6332,
+        "n": 359
+      },
+      "hydrology": {
+        "mae_ft": 0.3922,
+        "rmse_ft": 0.5607,
+        "n": 359
+      },
+      "tree": {
+        "mae_ft": 0.5845,
+        "rmse_ft": 0.8096,
+        "n": 359
+      },
+      "hybrid": {
+        "mae_ft": 0.4024,
+        "rmse_ft": 0.5045,
+        "n": 359
+      }
+    },
+    "storm_25_peak_32.2mm": {
+      "n": 360,
+      "persistence": {
+        "mae_ft": 0.6845,
+        "rmse_ft": 1.0148,
+        "n": 360
+      },
+      "dry_recession": {
+        "mae_ft": 0.5745,
+        "rmse_ft": 0.8929,
+        "n": 360
+      },
+      "hydrology": {
+        "mae_ft": 0.852,
+        "rmse_ft": 1.3443,
+        "n": 360
+      },
+      "tree": {
+        "mae_ft": 0.5861,
+        "rmse_ft": 0.8056,
+        "n": 360
+      },
+      "hybrid": {
+        "mae_ft": 0.7607,
+        "rmse_ft": 1.2081,
+        "n": 360
+      }
+    },
+    "storm_26_peak_63.5mm": {
+      "n": 360,
+      "persistence": {
+        "mae_ft": 1.2336,
+        "rmse_ft": 1.8609,
+        "n": 360
+      },
+      "dry_recession": {
+        "mae_ft": 0.9373,
+        "rmse_ft": 1.4778,
+        "n": 360
+      },
+      "hydrology": {
+        "mae_ft": 0.8759,
+        "rmse_ft": 1.3165,
+        "n": 360
+      },
+      "tree": {
+        "mae_ft": 0.7978,
+        "rmse_ft": 1.1764,
+        "n": 360
+      },
+      "hybrid": {
+        "mae_ft": 0.696,
+        "rmse_ft": 1.1181,
+        "n": 360
+      }
+    },
+    "storm_27_peak_27.6mm": {
+      "n": 315,
+      "persistence": {
+        "mae_ft": 0.4255,
+        "rmse_ft": 0.6802,
+        "n": 315
+      },
+      "dry_recession": {
+        "mae_ft": 0.4688,
+        "rmse_ft": 0.7312,
+        "n": 315
+      },
+      "hydrology": {
+        "mae_ft": 0.4674,
+        "rmse_ft": 0.7297,
+        "n": 315
+      },
+      "tree": {
+        "mae_ft": 0.3921,
+        "rmse_ft": 0.6504,
+        "n": 315
+      },
+      "hybrid": {
+        "mae_ft": 0.403,
+        "rmse_ft": 0.6445,
+        "n": 315
+      }
+    },
+    "storm_28_peak_136.6mm": {
+      "n": 357,
+      "persistence": {
+        "mae_ft": 2.8356,
+        "rmse_ft": 3.6598,
+        "n": 357
+      },
+      "dry_recession": {
+        "mae_ft": 2.2189,
+        "rmse_ft": 3.1153,
+        "n": 357
+      },
+      "hydrology": {
+        "mae_ft": 1.9948,
+        "rmse_ft": 2.766,
+        "n": 357
+      },
+      "tree": {
+        "mae_ft": 2.1605,
+        "rmse_ft": 2.8579,
+        "n": 357
+      },
+      "hybrid": {
+        "mae_ft": 1.8288,
+        "rmse_ft": 2.5951,
+        "n": 357
+      }
+    },
+    "storm_29_peak_37.9mm": {
+      "n": 360,
+      "persistence": {
+        "mae_ft": 0.5183,
+        "rmse_ft": 0.6267,
+        "n": 360
+      },
+      "dry_recession": {
+        "mae_ft": 0.4327,
+        "rmse_ft": 0.5791,
+        "n": 360
+      },
+      "hydrology": {
+        "mae_ft": 0.1987,
+        "rmse_ft": 0.2524,
+        "n": 360
+      },
+      "tree": {
+        "mae_ft": 0.6169,
+        "rmse_ft": 0.8448,
+        "n": 360
+      },
+      "hybrid": {
+        "mae_ft": 0.3177,
+        "rmse_ft": 0.414,
+        "n": 360
+      }
+    }
+  },
+  "warning": "This is not an operationally faithful comparison because antecedent rain uses retrospective AORC and archived HRRR issue availability is assumed. Event sample is intentionally selected and sparse; do not claim generalization or deployment skill from these metrics."
+}

@@ -1,0 +1,22 @@
+[tool.poetry]
+name = "creek-level"
+version = "0.1.0"
+description = "Site-specific gauge height forecasting research for BVKN7"
+authors = []
+package-mode = false
+
+[tool.poetry.dependencies]
+python = ">=3.12,<3.15"
+numpy = ">=2.0"
+pandas = ">=2.2"
+scikit-learn = ">=1.7"
+xarray = ">=2025.1"
+zarr = ">=3.0"
+s3fs = ">=2025.1"
+pyproj = ">=3.7"
+shapely = ">=2.0"
+polars = ">=1.20"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

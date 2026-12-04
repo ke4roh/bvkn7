@@ -1,0 +1,35 @@
+rest:
+  - resource: !secret bvkn7_forecast_url
+    scan_interval: 300
+    timeout: 15
+    sensor:
+      - name: Beaver Creek Stage Forecast
+        unique_id: bvkn7_stage_forecast
+        unit_of_measurement: ft
+        value_template: "{{ value_json.stage_ft }}"
+        json_attributes:
+          - generated_at
+          - stage_observation_at
+          - model_run
+          - valid_from
+          - valid_to
+          - model
+          - data_status
+          - refresh_status
+          - last_error
+          - points
+
+  - resource: !secret bvkn7_health_url
+    scan_interval: 300
+    timeout: 10
+    sensor:
+      - name: Beaver Creek Forecast Service
+        unique_id: bvkn7_forecast_service
+        value_template: "{{ value_json.status }}"
+        json_attributes:
+          - last_success
+          - last_error
+          - stale_forecast_available
+          - model_run
+          - valid_to
+          - forecast_points
